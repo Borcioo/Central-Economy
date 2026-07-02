@@ -28,7 +28,7 @@ class CE_ItemSpawningSystemSerializer : ScriptedStateSerializer
 	}
 
 	//------------------------------------------------------------------------------------------------
-	override ESerializeResult Serialize(notnull Managed instance, notnull BaseSerializationSaveContext context)
+	override ESerializeResult Serialize(notnull Managed instance, notnull SaveContext context)
 	{
 		CE_ItemSpawningSystem system = CE_ItemSpawningSystem.GetInstance();
 		if (!system)
@@ -80,7 +80,7 @@ class CE_ItemSpawningSystemSerializer : ScriptedStateSerializer
 	}
 
 	//------------------------------------------------------------------------------------------------
-	override bool Deserialize(notnull Managed instance, notnull BaseSerializationLoadContext context)
+	override bool Deserialize(notnull Managed instance, notnull LoadContext context)
 	{
 		CE_ItemSpawningSystem system = CE_ItemSpawningSystem.GetInstance();
 		if (!system)

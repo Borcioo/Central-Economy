@@ -8,7 +8,7 @@ class CE_ItemSerializer : ScriptedStateSerializer
 	}
 	
 	//------------------------------------------------------------------------------------------------
-	override ESerializeResult Serialize(notnull Managed instance, notnull BaseSerializationSaveContext context)
+	override ESerializeResult Serialize(notnull Managed instance, notnull SaveContext context)
 	{
 		const CE_Item itemInstance = CE_Item.Cast(instance);
 		
@@ -19,7 +19,7 @@ class CE_ItemSerializer : ScriptedStateSerializer
 	}
 	
 	//------------------------------------------------------------------------------------------------
-	override bool Deserialize(notnull Managed instance, notnull BaseSerializationLoadContext context)
+	override bool Deserialize(notnull Managed instance, notnull LoadContext context)
 	{
 		CE_Item itemInstance = CE_Item.Cast(instance);
 		

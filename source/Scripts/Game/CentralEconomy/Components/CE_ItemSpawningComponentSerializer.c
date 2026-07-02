@@ -7,7 +7,7 @@ class CE_ItemSpawningComponentSerializer : ScriptedComponentSerializer
 	}
 
 	//------------------------------------------------------------------------------------------------
-	override protected ESerializeResult Serialize(notnull IEntity owner, notnull GenericComponent component, notnull BaseSerializationSaveContext context)
+	override protected ESerializeResult Serialize(notnull IEntity owner, notnull GenericComponent component, notnull SaveContext context)
 	{
 		const CE_ItemSpawningComponent spawningComp = CE_ItemSpawningComponent.Cast(component);
 
@@ -21,7 +21,7 @@ class CE_ItemSpawningComponentSerializer : ScriptedComponentSerializer
 	}
 
 	//------------------------------------------------------------------------------------------------
-	override protected bool Deserialize(notnull IEntity owner, notnull GenericComponent component, notnull BaseSerializationLoadContext context)
+	override protected bool Deserialize(notnull IEntity owner, notnull GenericComponent component, notnull LoadContext context)
 	{
 		CE_ItemSpawningComponent spawningComp = CE_ItemSpawningComponent.Cast(component);
 		

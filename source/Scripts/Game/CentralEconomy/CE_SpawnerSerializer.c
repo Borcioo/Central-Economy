@@ -12,7 +12,7 @@ class CE_SpawnerSerializer : ScriptedStateSerializer
 	}
 	
 	//------------------------------------------------------------------------------------------------
-	override ESerializeResult Serialize(notnull Managed instance, notnull BaseSerializationSaveContext context)
+	override ESerializeResult Serialize(notnull Managed instance, notnull SaveContext context)
 	{
 		//Print("CE TESTMEOW: " + instance);
 		
@@ -25,7 +25,7 @@ class CE_SpawnerSerializer : ScriptedStateSerializer
 	}
 	
 	//------------------------------------------------------------------------------------------------
-	override bool Deserialize(notnull Managed instance, notnull BaseSerializationLoadContext context)
+	override bool Deserialize(notnull Managed instance, notnull LoadContext context)
 	{
 		//Print("CE TESTMEOW: " + instance);
 		
