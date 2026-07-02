@@ -1,1 +1,4 @@
 *.rdb
+
+# EnfusionMCP injected Workbench handler scripts (dev tooling, never ship)
+source/Scripts/WorkbenchGame/EnfusionMCP/
